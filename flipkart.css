@@ -1,0 +1,1400 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    font-family: inter_regular, fallback-inter_regular, Arial, sans-serif;
+}
+body{
+    width: 99.9%;
+    height: 100vw;
+    background-color: #F1F3F6;
+    overflow: auto;
+}
+#navbar{
+    width: 99.5%;
+    height: 70px;
+    background-color: white;
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    margin-left: 0.3%;
+    position: fixed;
+    margin-top: -1%;
+    font-weight: normal;
+}
+#logo{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    margin-left: 3%;
+    margin-top: 0.3%;
+}
+#logoinner{
+    width: 65%;
+    height: 48%;
+    margin-left: 35%;
+    margin-top: 10%;
+    background-image: url(./logo.png);
+    background-size: 100% 100%;
+    display: flex;
+}
+#iconsearch{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15%;
+}
+#searchingbar{
+    width: 50%;
+    height: 95%;
+    display: flex;
+}
+#searchicon{
+    width: 6%;
+    height: 60%;
+    display: flex;
+    margin-top: 2%;
+    border-radius: 20% 0 0 20%;
+    background-color: #F1F3F6;
+    margin-left: 5%;
+}
+#insidesearch{
+    width: 95%;
+    height: 60%;
+    display: flex;
+    margin-top: 2%;
+}
+#searchtext{
+    width: 100%;
+    height: 98%;
+    font-size: 100%;
+    margin-left: -1%;
+    background-color: #F1F3F6;
+    border-radius: 0 10px 10px 0;
+    border: none;
+    outline: none;
+
+}
+#login{
+    width: 11%;
+    height: 80%;
+    background-color: white;
+    margin-top: 0.4%;
+}
+.dropdown{
+    position: relative;
+    display: inline-block;
+}
+.dropbtn {
+    background-color: white;
+    color: black;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 7%;
+}
+.dropbtn:hover{
+    background-color: blue;
+}
+.dropbtn i{
+    margin-right: 5px;
+}
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 40px;
+    right: 0;
+    min-width: 220px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 999;
+    border-radius: 5px;
+    background-color: white;
+}
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+.signup {
+    margin-left: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+#cart{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-left: -3%;
+}
+#carttext{
+    font-size: 15px;
+    margin-left: 10px;
+}
+#storelogo{
+    width: 180%;
+    height: 180%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#storelogotext{
+    font-size: 16px;
+    margin-top: 2%;
+    margin-left: 10%;
+}
+#Becomeaseller{
+    width: 13%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+}
+#dots{
+    width: 6%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#mainproductdetails{
+    width: 100%;
+    height: 100vh;
+}
+#Product{
+    width: 98%;
+    height: 15%;
+    background-color: #F1F3F6;
+    display: flex;
+    margin-left: 1%;
+    margin-top: 1%;
+}
+.productimages{
+    width: 15%;
+    height: 100%;
+    margin-top: 4.5%;
+    background-color: white;
+}
+#image1{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart/bike\ image.webp);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 15%;
+    margin-left: 25%;
+}
+#namebike{
+    margin-left: 30%;
+    margin-top: -4%;
+}
+#image2{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//phone.png);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 15%;
+    margin-left: 20%;
+}
+#Mobiletext{
+    font-size: 15px;
+}
+#image3{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//human\ being.png);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 11%;
+    margin-left: 20%;
+}
+#Fashiontext{
+    margin-left: 8%;
+    margin-top: -5%;
+}
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 30px;
+}
+nav ul li{
+    position: relative;
+}
+nav ul li a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    padding: 15px 25px;
+    display: block;
+}
+nav ul li ul{
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    background: #fff;
+    min-width: 220px;
+    border: 1px solid #ddd;
+    display: none;
+    z-index: 999;
+}
+.productimages ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.productimages ul li{
+    position: relative;
+}  
+.productimages ul li a{
+    text-decoration: none;
+    color: #000;
+    background-color: white;
+    font-weight: 500;
+    padding: 12px 16px;
+    display: block;
+}  
+.productimages ul li ul{
+    position: absolute;
+    top: 100%;
+    left: -120%;
+    background: #fff;
+    min-width: 270px;
+    border: 1px solid #ddd;
+    display: none;
+    z-index: 999;
+}
+.productimages ul li:hover ul{
+    display: block;
+}
+.productimages ul li ul li a:hover{
+    background: #f2f2f2;
+}
+.productimages ul li ul li ul{
+    left: 100%;
+    top: 0;
+}
+#image4{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//electronic.png);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 10%;
+}
+#Electronicstext{
+    margin-left: -15%;
+    margin-top: -5%;
+}
+#image5{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//chair.png);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 8%;
+}
+#hometext{
+    font-size: 15px;
+    margin-left: -35%;
+    margin-top: -5%;
+}
+#image6{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//tv.jpg);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 11%;
+    margin-left: 20%;
+}
+#image7{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//aeroplane.webp);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 11%;
+    margin-left: 25%;
+}
+#flightbookings{
+  margin-left: 19%;
+}
+#image8{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//teddy\ beer.png);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 11%;
+    margin-left: 25%;
+}
+#Beautyfoodtext{
+    margin-top: -10%;
+    z-index: 999;
+}
+#image9{
+    width: 100%;
+    height: 60%;
+    background-image: url(../flipkart//sharf.webp);
+    background-size: 50% 90%;
+    background-repeat: no-repeat;
+    display: flex;
+    margin-top: 11%;
+    margin-left: 10%;
+}
+#Grocery{
+    margin-left: 15%;
+    margin-top: 20%;
+}
+#displaypromos{
+    width: 98%;
+    height: 30%;
+    margin-left: 1%;
+    margin-top: 5.5%;
+    background-image: url(../flipkart/promontion/image1.webp);
+    background-size: 100% 100%;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-image 1s;
+}
+.buttons{
+    background-color: white;
+    border: none;
+    outline: none;
+    margin: 0px;
+    width: 35px;
+    height: 80px;
+    font-size: 15px;
+    transition: all 0.5s;
+}
+.buttons:hover{
+    background-color: black;
+    color: white;
+}
+#saledeals{
+    width: 98%;
+    height: 25%;
+    background-image: url(./sale\ deals\ are\ revealed.webp);
+    background-size: 100% 100%;
+    display: flex;
+    margin-left: 1%;
+    margin-top: 1%;
+}
+#productdetails1 {
+    width: 98%;
+    height: 40%;
+    background-color: white;
+    display: flex;
+    margin-left: 1%;
+    margin-top: 1%;
+}
+#productdetails1main {
+    width: 85%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+#topDealstext{
+    width: 100%;
+    height: 15%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+#productdetails1frist {
+    width: 100%;
+    height: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#productdetails1frist_frist{
+    width: 100%;
+    height: 80%;
+    display: flex;
+}
+.images{
+    width: 95%;
+    height: 95%;
+    display: flex;
+    margin-top: 0.5%;
+    margin-left: 0.5%;
+}
+.images:hover{
+    transform: scale(1,1.1);
+}
+#productdetails1frist_second{
+    width: 100%;
+    height: 20%;
+    display: flex;
+}
+.imagesname{
+    width: 95%;
+    height: 95%;
+    display: flex;
+    margin-top: -0.5%;
+    margin-left: 3%;
+}
+.imagesize{
+    background-position: 50% 50%;
+}
+#productimage1{
+    width: 100%;
+    height: 100%;
+    background-image: url(./Geysers.webp);
+    background-size: 95% 95%;
+    background-repeat: no-repeat;
+}
+#productimage2{
+    width: 100%;
+    height: 100%;
+    background-image: url(./home.webp);
+    background-size: 95% 95%;
+    background-repeat: no-repeat;
+}
+#productimage3{
+    width: 100%;
+    height: 100%;
+    background-image: url(./projector.webp);
+    background-size: 95% 95%;
+    background-repeat: no-repeat;
+}
+#productimage4{
+    width: 35%;
+    height: 100%;
+    background-image: url(./sony.webp);
+    background-size: 95% 95%;
+    background-repeat: no-repeat;
+    margin-left: 30%;
+}
+#productimage5{
+    width: 100%;
+    height: 100%;
+    background-image: url(./tv.jpg);
+    background-size: 95% 95%;
+    background-repeat: no-repeat;
+}
+#productimage6{
+    width: 100%;
+    height: 100%;
+    background-image: url(./watch.webp);
+    background-size: 95% 95%;
+    background-repeat: no-repeat;
+}
+#productdetails1secound{
+    width: 15%;
+    height: 100%;
+}
+#productdetails1secoundimage{
+    width: 95%;
+    height: 90%;
+    margin-top: 7%;
+    margin-left: 5%;
+    background-image: url(./shopfashion.webp);
+    background-size: 100% 100%;
+}
+.detailmagesname3{
+    margin-left: 70%;
+}
+.detailmagesname4{
+    margin-left: -5%;
+}
+.detailprice{
+  margin-left: 20%;
+}
+#detailmonitors{
+    margin-left: 20%;
+}
+#detailproject{
+    margin-left: 70%;
+}
+#productdetails2{
+    width: 100%;
+    height: 300px;
+    background-color: #F1F3F6;
+    margin-top: 1%;
+    display: flex;
+}
+.productdetails2images1{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./floor\ furnishing.webp);
+    background-size: 100% 100%;
+}
+.productdetails2images2{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./mixer.webp);
+    background-size: 100% 100%;
+}
+.productdetails2images3{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./price\ drop\ alert.webp);
+    background-size: 100% 100%;
+}
+#productdetails3{
+    width: 98%;
+    height: 300px;
+    background-color: white;
+    margin-left: 1%;
+    display: flex;
+    flex-direction: column;
+}
+#productdetails3image{
+    width: 100%;
+    height: 85%;
+}
+#imagecontainer{
+    width: 100%;
+    height: 80%;
+    display: flex;
+}
+.productdetails3imagespic1{
+    width: 11.5%;
+    height: 100%;
+    display: flex;
+    margin-left: 2%;
+    background-image: url(./soft\ toys.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic2{
+    width: 11.5%;
+    height: 100%;
+    display: flex;
+    margin-left: 3%;
+    background-image: url(./toys\ and\ games.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic3{
+    width: 11.5%;
+    height: 100%;
+    display: flex;
+    margin-left: 2%;
+    background-image: url(./pens.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic4{
+    width: 11.5%;
+    height: 100%;
+    display: flex;
+    margin-left: 3.5%;
+    background-image: url(./coffe\ powder.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic5{
+    width: 12%;
+    height: 100%;
+    display: flex;
+    margin-left: 3.5%;
+    background-image: url(./best\ of\ action\ toys.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic6{
+    width: 12%;
+    height: 100%;
+    display: flex;
+    margin-left: 2%;
+    background-image: url(./remote\ car.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic7{
+    width: 11.5%;
+    height: 100%;
+    display: flex;
+    margin-left: 2%;
+    background-image: url(./peanut.webp);
+    background-size: 100% 95%;
+    background-repeat: no-repeat;
+}
+.productdetails3imagespic1:hover,
+.productdetails3imagespic2:hover,
+.productdetails3imagespic3:hover,
+.productdetails3imagespic4:hover,
+.productdetails3imagespic5:hover,
+.productdetails3imagespic6:hover,
+.productdetails3imagespic7:hover{
+    transform: scale(1,1.1);
+}
+#productdetails3imagespictext{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    margin-left: 1%;
+}
+.productdetails3imagespic{
+    width: 13%;
+    height: 100%;
+    display: flex;
+    margin-left: 2%;
+}
+.itemtext{
+    margin-left: 7%;
+}
+.itemtexts{
+    margin-left: 5%;
+}
+#productdetails4{
+    width: 100%;
+    height: 280px;
+    background-color: #F1F3F6;
+    margin-top: 1%;
+    display: flex;
+}
+.productdetails4images1{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./mens\ sports.webp);
+    background-size: 100% 100%;
+}
+.productdetails4images2{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./trolleysbags.webp);
+    background-size: 100% 100%;
+}
+.productdetails4images3{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./axorcastrol.webp);
+    background-size: 100% 100%;
+}
+#productdetails5{
+    width: 99%;
+    height: 675px;
+    margin-right: 1%;
+    display: flex;
+}
+#productdetails5container{
+    width: 33%;
+    height: 98%;
+    margin-left: 1%;
+    background-color: white;
+}
+#productdetails5text{
+    width: 100%;
+    height: 10%;
+    font-size: 25px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+.productdetails5containerinner{
+    width: 100%;
+    height: 45%;
+    display: flex;
+}
+.productdetails5pics{
+    width: 48%;
+    height: 98%;
+    margin-left: 2%;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+.productdetails5pics1{
+    width: 100%;
+    height: 80%;
+    background-image: url(./cellphone.webp);
+    background-size: 60% 100%;
+    background-repeat: no-repeat;
+    margin-left: 20%;
+}
+.productdetails5pics2{
+    width: 100%;
+    height: 80%;
+    background-image: url(./earbuds.webp);
+    background-size: 99% 99%;
+    background-repeat: no-repeat;
+    margin: 1%;
+}
+.productdetails5pics3{
+    width: 100%;
+    height: 80%;
+    background-image: url(./smartwatch.webp);
+    background-size: 99% 99%;
+    background-repeat: no-repeat;
+    margin: 1%;
+}
+.productdetails5pics4{
+    width: 100%;
+    height: 80%;
+    background-image: url(./iphone.webp);
+    background-size: 99% 99%;
+    background-repeat: no-repeat;
+    margin: 1%;
+}
+.productdetails5pics1:hover,
+.productdetails5pics2:hover,
+.productdetails5pics3:hover,
+.productdetails5pics4:hover{
+    transform: scale(1,1.1);
+}
+.picname{
+    width: 90%;
+    height: 10%;
+    font-size: 15px;
+    margin-left: 5%;
+}
+.product5offer{
+    color: green;
+    font-size: 16px;
+}
+#productdetails5image{
+    width: 66%;
+    height: 100%;
+    margin-left: 1%;
+    background-image: url(./top\ selling\ smartphones.webp);
+    background-size: 100% 100%;
+}
+#productdetail6{
+    width: 98%;
+    height: 300px;
+    margin: 1%;
+    background-color: white;
+}
+#productdetail6text{
+    width: 99%;
+    height: 20%;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    margin-left: 1%;
+}
+#productdetail6container{
+    width: 100%;
+    height: 65%;
+    display: flex;
+}
+.productdetail6image1{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./samsung\ galaxy.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+    margin-left: 3%;
+}
+.productdetail6image2{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./google\ pixel.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail6image3{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./nothing\ phone.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail6image4{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./oppo.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail6image5{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./vivo.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail6image6{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./realme.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail6image7{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    background-image: url(./motorola.webp);
+    display: flex;
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail6image1:hover,
+.productdetail6image2:hover,
+.productdetail6image3:hover,
+.productdetail6image4:hover,
+.productdetail6image5:hover,
+.productdetail6image6:hover,
+.productdetail6image7:hover{
+    transform: scale(1,1.1);
+}
+
+#productdetail6imagetext{
+    width: 100%;
+    height: 15%;
+    display: flex;
+}
+.productdetail6imagetexts{
+    width: 12.5%;
+    height: 70%;
+    margin-left: 4%;
+    display: flex;
+    font-size: 20px;
+    margin-top: 0.5%;
+}
+#productdetail7{
+    width: 98%;
+    height: 320px;
+    margin: 1%;
+    background-color: white;
+}
+#productdetail7text{
+    width: 99%;
+    height: 18%;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    margin-left: 1%;
+}
+#productdetail7container{
+    width: 100%;
+    height: 70%;
+    display: flex;
+}
+.productdetail7image{
+    width: 12%;
+    height: 100%;
+    margin-left: 1%;
+    background-color: red;
+    display: flex;
+}
+.productdetail7image1{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./shoerack.avif);
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+    margin-left: 3%;
+}
+.productdetail7image2{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./beds.jpeg);
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+}
+.productdetail7image3{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./dressing\ table.webp);
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+}
+.productdetail7image4{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./mattress.webp);
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+}
+.productdetail7image5{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./bean\ bag.webp);
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+}
+.productdetail7image6{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./chairs.webp);
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+}
+.productdetail7image7{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    background-image: url(./tv\ unit.webp);
+    display: flex;
+    background-size: 80% 95%;
+    background-repeat: no-repeat;
+}
+.productdetail7image1:hover,
+.productdetail7image2:hover,
+.productdetail7image3:hover,
+.productdetail7image4:hover,
+.productdetail7image5:hover,
+.productdetail7image6:hover,
+.productdetail7image7:hover{
+    transform: scale(1,1.1);
+}
+#productdetail7imagetext{
+    width: 100%;
+    height: 11%;
+    display: flex;
+}
+.productdetail7imagetexts{
+    width: 12.5%;
+    height: 70%;
+    margin-left: 4%;
+    display: flex;
+    font-size: 20px;
+    margin-top: 0.5%;
+}
+#productdetails8{
+    width: 100%;
+    height: 280px;
+    background-color: #F1F3F6;
+    margin-top: 1%;
+    display: flex;
+}
+.productdetails8images1{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./bestselling.webp);
+    background-size: 100% 100%;
+}
+.productdetails8images2{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./oneplus.webp);
+    background-size: 100% 100%;
+}
+.productdetails8images3{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./boat.webp);
+    background-size: 100% 100%;
+}
+#productdetails9{
+    width: 98%;
+    height: 150px;
+    margin-left: 1%;
+    display: flex;
+}
+.productdetails9image1{
+    width: 25%;
+    height: 100%;
+    background-image: url(./premium.webp);
+    background-size: 100% 100%;
+    display: flex;
+}
+.productdetails9image2{
+    width: 25%;
+    height: 100%;
+    background-image: url(./galaxytab.webp);
+    background-size: 100% 100%;
+    display: flex;
+}
+.productdetails9image3{
+    width: 25%;
+    height: 100%;
+    background-image: url(./trimmer.webp);
+    background-size: 100% 100%;
+    display: flex;
+}
+.productdetails9image4{
+    width: 25%;
+    height: 100%;
+    background-image: url(./laptopimag.webp);
+    background-size: 100% 100%;
+    display: flex;
+}
+#productdetails10{
+    width: 100%;
+    height: 280px;
+    background-color: #F1F3F6;
+    margin-top: 1%;
+    display: flex;
+}
+.productdetails10images1{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./1.webp);
+    background-size: 100% 100%;
+}
+.productdetails10images2{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./2.webp);
+    background-size: 100% 100%;
+}
+.productdetails10images3{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./3.webp);
+    background-size: 100% 100%;
+}
+#productdetails11{
+    width: 100%;
+    height: 280px;
+    background-color: #F1F3F6;
+    margin-top: 1%;
+    display: flex;
+}
+.productdetails11images1{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./4.webp);
+    background-size: 100% 100%;
+}
+.productdetails11images2{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./5.webp);
+    background-size: 100% 100%;
+}
+.productdetails11images3{
+    width: 32%;
+    height: 90%;
+    margin-left: 1%;
+    margin-top: 1%;
+    display: flex;
+    background-image: url(./6.webp);
+    background-size: 100% 100%;
+}
+#productdetail12{
+    width: 98%;
+    height: 300px;
+    margin: 1%;
+    background-color: white;
+}
+#productdetail12text{
+    width: 99%;
+    height: 20%;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    margin-left: 1%;
+}
+#productdetail12container{
+    width: 100%;
+    height: 65%;
+    display: flex;
+}
+.productdetail12image1{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./pressure\ cooker.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+    margin-left: 3%;
+}
+.productdetail12image2{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./home\ decoratives.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail12image3{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./painting.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail12image4{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./mosquito\ net.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail12image5{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./jaipur.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail12image6{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    display: flex;
+    background-image: url(./home\ emergency.webp);
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail12image7{
+    width: 13%;
+    height: 100%;
+    margin-left: 1%;
+    background-image: url(./5\ in\ 1\ bed\ sheet.webp);
+    display: flex;
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+}
+.productdetail12image1:hover,
+.productdetail12image2:hover,
+.productdetail12image3:hover,
+.productdetail12image4:hover,
+.productdetail12image5:hover,
+.productdetail12image6:hover,
+.productdetail12image7:hover{
+    transform: scale(1,1.1);
+}
+#productdetail12imagetext{
+    width: 100%;
+    height: 15%;
+    display: flex;
+}
+.productdetail12imagetexts{
+    width: 12.5%;
+    height: 70%;
+    margin-left: 4%;
+    display: flex;
+    font-size: 20px;
+    margin-top: 0.5%;
+}
+
+.container {
+    width: 97%;
+    margin: 0 auto;
+}
+.section {
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+.section-title {
+    font-size: 20px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 15px;
+}
+.subsection-title {
+    font-size: 16px;
+    color: #555;
+    font-weight: normal;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+.content-block p{
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+ul{
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-left: 20px;
+    font-weight: normal;
+}
+
+ul li{
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+#Flipkartdetail{
+    width: 99.5%;
+    height: 350px;
+    background-color: rgb(33, 33, 33);
+    margin: 0.2%;
+    border-radius: 0 0 10px 10px;
+}
+#Flipkartdetail1{
+    width: 90%;
+    height: 78%;
+    margin-left: 5%;
+    display: flex;
+}
+.Flipkartdetail1info{
+    width: 16%;
+    height: 90%;
+    margin-top: 2%;
+    margin-left: 0.5%;
+    color: white;
+    line-height: 20px;
+    font-size: 13.5px;
+    letter-spacing: 1px;
+}
+.Flipkartdetail1infos{
+    width: 16%;
+    height: 80%;
+    margin-top: 2%;
+    margin-left: 0.5%;
+    color: white;
+    line-height: 20px;
+    font-size: 13.5px;
+    letter-spacing: 1px;
+    border-left: 1px solid gray;
+    padding-left: 2%;
+
+}
+.maininfo{
+    font-size: 10px;
+    color: rgb(176, 190, 197);
+    text-decoration: none
+}
+.contact{
+    color: blue;
+}
+.Flipkartdetail1info:hover{
+    text-decoration: underline;
+}
+.Flipkartdetail1infos:hover{
+    text-decoration: underline;
+}
+#Flipkartdetail2{
+    width: 100%;
+    height: 15%;
+    border-top: 1px solid gray;
+}
+#Flipkartdetail2sub{
+    width: 90%;
+    height: 50%;
+    margin-left: 5%;
+    margin-top: 1.5%;
+    display: flex;
+    color: white;
+}
+#maincontainer{
+    width: 50%;
+    height: 100%;
+    display: flex;
+}
+.content{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#subcontainer{
+    width: 50%;
+    height: 100%;
+    display: flex;
+}
+.content2{
+    width: 35%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.content3{
+    width: 65%;
+    height: 100%;
+    display: flex;
+}
+.imagelast{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    margin-top: 2%;
+    margin-left: 1%;
+    background-image: url(../flipkart/payment\ methods.webp);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+#coloricon{
+    color: orange;
+}
